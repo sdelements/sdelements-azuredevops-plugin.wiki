@@ -14,9 +14,9 @@ Enter the SD Elements instance URL as well as your APIv2 token. The APIv2 token 
 
 ![Enter service connection details](https://raw.githubusercontent.com/wiki/sdelements/sdelements-azuredevops-plugin/images/sdelements-azure-devops-service-connection.png)
 
-# Add SD Elements plugin to Pipeline
+# Add  SD Elements Risk Policy Check to Pipeline
 
-In your pipeline add a new task and select "SD Elements" from the "Build" list.
+In your pipeline add a new task and select "SD Elements Risk Policy Check" from the "Build" list.
 
 ![Add SD Elements task](https://raw.githubusercontent.com/wiki/sdelements/sdelements-azuredevops-plugin/images/sdelements-azure-devops-add-task.png)
 
@@ -32,3 +32,21 @@ For example, the Project ID is 2455 in the screenshot below:
 ![SD Elements project overview](https://raw.githubusercontent.com/wiki/sdelements/sdelements-azuredevops-plugin/images/sdelements-project-overview-project-id.png)
 
 Save your pipeline changes.
+
+#  SD Elements Risk Policy Check build behavior
+
+The SD Elements Risk Policy Check task succeeds or fails according to its Risk policy compliance status.
+
+## Build Pass
+
+The task succeeds when the SD Elements project meets its Risk policy requirements.
+
+![SD Elements project overview](https://raw.githubusercontent.com/wiki/sdelements/sdelements-azuredevops-plugin/images/sdelements-azure-devops-build-pass.png)
+
+## Build Failure
+
+The task fails when the SD Elements project does not meets its Risk policy requirements.
+
+![SD Elements project overview](https://raw.githubusercontent.com/wiki/sdelements/sdelements-azuredevops-plugin/images/sdelements-azure-devops-build-failure.png)
+
+* A link to the SD Elements project is included in the error message: open the URL to learn how to bring the project into compliance.
