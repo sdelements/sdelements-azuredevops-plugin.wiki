@@ -20,7 +20,9 @@ In your pipeline add a new task and select "SD Elements" from the "Build" list.
 
 ![Add SD Elements task](https://raw.githubusercontent.com/wiki/sdelements/sdelements-azuredevops-plugin/images/sdelements-azure-devops-add-task.png)
 
-In the required fields,
+Select the task in the pipeline and enter the required fields,
+
+![Configure SD Elements task](https://raw.githubusercontent.com/wiki/sdelements/sdelements-azuredevops-plugin/images/sdelements-azure-devops-configure-task.png)
 
 * **Server Endpoint**: Select the service endpoint defined earlier from the dropdown. Alternatively, a new endpoint can be created ad hoc, as well.
 * **Project ID**: Enter the ID of the SD Elements project. The Project ID is identified on the "Overview" page.
