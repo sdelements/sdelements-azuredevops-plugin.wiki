@@ -31,3 +31,4 @@ For example, the Project ID is 2455 in the screenshot below:
 
 ![SD Elements project overview](https://raw.githubusercontent.com/wiki/sdelements/sdelements-azuredevops-plugin/images/sdelements-project-overview-project-id.png)
 
+Save your pipeline changes.
