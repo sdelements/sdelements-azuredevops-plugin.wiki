@@ -14,5 +14,18 @@ Enter the SD Elements instance URL as well as your APIv2 token. The APIv2 token 
 
 ![Enter service connection details](https://raw.githubusercontent.com/wiki/sdelements/sdelements-azuredevops-plugin/images/sdelements-azure-devops-service-connection.png)
 
+# Add SD Elements plugin to Pipeline
 
+In your pipeline add a new task and select "SD Elements" from the "Build" list.
+
+![Add SD Elements task](https://raw.githubusercontent.com/wiki/sdelements/sdelements-azuredevops-plugin/images/sdelements-azure-devops-add-task.png)
+
+In the required fields,
+
+* *Server Endpoint*: Select the service endpoint defined earlier from the dropdown. Alternatively, a new endpoint can be created ad hoc, as well.
+* *Project ID*: Enter the ID of the SD Elements project. The Project ID is identified on the "Overview" page.
+
+For example, the Project ID is 2455 in the screenshot below:
+
+![SD Elements project overview](https://raw.githubusercontent.com/wiki/sdelements/sdelements-azuredevops-plugin/images/sdelements-project-overview-project-id.png)
 
