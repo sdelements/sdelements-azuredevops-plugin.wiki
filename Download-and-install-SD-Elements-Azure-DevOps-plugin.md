@@ -22,8 +22,8 @@ In your pipeline add a new task and select "SD Elements" from the "Build" list.
 
 In the required fields,
 
-* *Server Endpoint*: Select the service endpoint defined earlier from the dropdown. Alternatively, a new endpoint can be created ad hoc, as well.
-* *Project ID*: Enter the ID of the SD Elements project. The Project ID is identified on the "Overview" page.
+* **Server Endpoint**: Select the service endpoint defined earlier from the dropdown. Alternatively, a new endpoint can be created ad hoc, as well.
+* **Project ID**: Enter the ID of the SD Elements project. The Project ID is identified on the "Overview" page.
 
 For example, the Project ID is 2455 in the screenshot below:
 
