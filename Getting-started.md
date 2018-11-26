@@ -6,7 +6,7 @@ For on-premise TFS installs download the .vsix file to a temporary location.
 
 # Create an SD Elements service endpoint
 
-After the extension is installed, create a new service endpoint to your SD Elements instance.
+After the extension is installed, navigate to the Azure DevOps project settings and create a new service endpoint to your SD Elements instance.
 
 ![Create service connection](https://raw.githubusercontent.com/wiki/sdelements/sdelements-azuredevops-plugin/images/sdelements-azure-devops-new-service-connection.png)
 
